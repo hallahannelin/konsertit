@@ -1,8 +1,8 @@
 {
  "Menoinfo": {
-  "failures": 0,
-  "last_count": 4,
-  "last_error": null,
+  "failures": 1,
+  "last_count": 0,
+  "last_error": "RuntimeError: AI ei palauttanut listaa / no JSON list in AI reply",
   "last_ok": "2026-12-20"
  },
  "Lippu.fi": {
