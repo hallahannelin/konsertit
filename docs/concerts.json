@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:50",
+ "updated": "2026-12-20T20:09",
  "new_days": 14,
  "concerts": [
   {
@@ -15,9 +15,18 @@
    "title": "Lumiukko -musiikkisatu",
    "date": "2026-12-20",
    "time": "",
-   "venue": "Spektri, Hämeenlinna",
+   "venue": "Spektri",
    "url": "https://visithame.fi/event/6b17c8461869940007c81a85_1/",
    "source": "Visit Häme",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Hämeenlinnan Mieskuoron joulukonsertti",
+   "date": "2026-12-21",
+   "time": "15:00",
+   "venue": "Vanajan kirkko, Hautausmaantie 20, 13110 Hämeenlinna",
+   "url": "https://hame.menoinfo.fi/fi-FI/page/6b1bba1d704f800007771ea3/H%C3%A4meenlinnan%20Mieskuoron%20joulukonsertti",
+   "source": "Menoinfo",
    "first_seen": "2026-12-20"
   },
   {
@@ -27,6 +36,96 @@
    "venue": "Suisto-klubi, Verkatehtaankuja 7, 13200 Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6aa8b56fa2959eeb6bdd3a2c/Johnny%20Burgin%20(US)",
    "source": "Menoinfo",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Kauneimmat Joululaulut Lammin seurakunnassa",
+   "date": "2026-12-22",
+   "time": "16:00",
+   "venue": "Lammin seurakunta, Katariinantie 2, 16900 Lammi",
+   "url": "https://hame.menoinfo.fi/fi-FI/page/6b0d50ea661ad3000735eccf/Kauneimmat%20Joululaulut%20Lammin%20seurakunnassa",
+   "source": "Menoinfo",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Live @ Albertin Kellari – Kepittäjät",
+   "date": "2026-12-26",
+   "time": "",
+   "venue": "Albertin Kellari",
+   "url": "https://visithame.fi/event/6b129ec7230f4c0007219300/",
+   "source": "Visit Häme",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Tapsanpäivän Pete Peltola",
+   "date": "2026-12-26",
+   "time": "",
+   "venue": "Kylis",
+   "url": "https://visithame.fi/event/6ada42967850f1000764d55a/",
+   "source": "Visit Häme",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Live @ Albertin Kellari – Ants In The Pants",
+   "date": "2026-12-31",
+   "time": "",
+   "venue": "Albertin Kellari",
+   "url": "https://visithame.fi/event/6afed6288e81bc0007ed2f79/",
+   "source": "Visit Häme",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "SEMIPERFECKT STRANGERS!",
+   "date": "2026-12-31",
+   "time": "",
+   "venue": "Hämeenlinna",
+   "url": "https://visithame.fi/event/6b1485c349296f00074a9198_0/",
+   "source": "Visit Häme",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "SEMIPERFECKT STRANGERS!",
+   "date": "2027-01-01",
+   "time": "",
+   "venue": "Hämeenlinna",
+   "url": "https://visithame.fi/event/6b1485c349296f00074a9198_1/",
+   "source": "Visit Häme",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Kristalleista Kristukseen -ylistysilta",
+   "date": "2027-01-04",
+   "time": "",
+   "venue": "Hämeenlinna",
+   "url": "https://visithame.fi/event/6b224f0e1869940007c96d79/",
+   "source": "Visit Häme",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Aron – Elvis gospel",
+   "date": "2027-01-06",
+   "time": "",
+   "venue": "Hämeenlinna",
+   "url": "https://visithame.fi/event/6b16fd55704f80000776833b/",
+   "source": "Visit Häme",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Tunnelmallinen Loppiaiskonsertti",
+   "date": "2027-01-06",
+   "time": "",
+   "venue": "Hämeenlinna",
+   "url": "https://visithame.fi/event/6b22af01ed64af00079f6178/",
+   "source": "Visit Häme",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Live @ Albertin Kellari – Pekka Tiilikainen & Beatmakers",
+   "date": "2027-01-08",
+   "time": "",
+   "venue": "Albertin Kellari",
+   "url": "https://visithame.fi/event/6b23ee3a1869940007c9ae24/",
+   "source": "Visit Häme",
    "first_seen": "2026-12-20"
   }
  ]

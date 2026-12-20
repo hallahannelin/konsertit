@@ -1,7 +1,7 @@
 {
  "Menoinfo": {
   "failures": 0,
-  "last_count": 2,
+  "last_count": 4,
   "last_error": null,
   "last_ok": "2026-12-20"
  },
@@ -12,7 +12,7 @@
  },
  "Visit Häme": {
   "failures": 0,
-  "last_count": 1,
+  "last_count": 12,
   "last_error": null,
   "last_ok": "2026-12-20"
  },
