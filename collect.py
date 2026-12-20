@@ -158,7 +158,7 @@ SIVU:
 def ai_extract(client, content, page_url):
     msg = client.messages.create(
         model=config.AI_MODEL,
-        max_tokens=32000,
+        max_tokens=16000,
         messages=[{"role": "user", "content": PROMPT.format(
             town=config.TOWN, today=TODAY.isoformat(), page_url=page_url, content=content)}],
     )
