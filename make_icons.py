@@ -15,3 +15,16 @@ def icon(n):
 
 icon(192)
 icon(512)
+
+# Small status-bar icon for notifications: white note on transparent background
+# (Android shows only the shape of this one, so it must not have a background).
+s = 384
+im = Image.new("RGBA", (s, s), (0, 0, 0, 0))
+d = ImageDraw.Draw(im)
+c, u = (255, 255, 255, 255), s / 100
+d.ellipse([18*u, 66*u, 40*u, 82*u], fill=c)
+d.ellipse([58*u, 58*u, 80*u, 74*u], fill=c)
+d.rectangle([35*u, 22*u, 40*u, 74*u], fill=c)
+d.rectangle([75*u, 14*u, 80*u, 66*u], fill=c)
+d.polygon([(35*u, 22*u), (80*u, 14*u), (80*u, 26*u), (35*u, 34*u)], fill=c)
+im.resize((96, 96), Image.LANCZOS).save("docs/badge-96.png")
