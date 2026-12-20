@@ -13,8 +13,8 @@ def icon(n):
     d.polygon([(40*u, 30*u), (72*u, 24*u), (72*u, 32*u), (40*u, 38*u)], fill=c)
     im.resize((n, n), Image.LANCZOS).save(f"docs/icon-{n}.png")
 
-icon(192)
-icon(512)
+# The app icon (docs/icon-192.png, docs/icon-512.png) is now your own design,
+# uploaded directly, so it is no longer drawn here.
 
 # Small status-bar icon for notifications: white note on transparent background
 # (Android shows only the shape of this one, so it must not have a background).
