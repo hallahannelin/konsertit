@@ -1,5 +1,5 @@
 // Service worker: makes the page installable, works offline, and shows push reminders.
-const CACHE = "konsertit-v1";
+const CACHE = "konsertit-v2";
 const SHELL = ["./", "index.html", "manifest.json", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
@@ -28,7 +28,7 @@ self.addEventListener("push", e => {
   let data = { title: "Konsertit 🎵", body: "Katso tulevat konsertit!" };
   try { data = { ...data, ...e.data.json() }; } catch (_) {}
   e.waitUntil(self.registration.showNotification(data.title, {
-    body: data.body, icon: "icon-192.png", badge: "icon-192.png", tag: "konsertit",
+    body: data.body, icon: "icon-192.png", badge: "badge-96.png", tag: "konsertit",
   }));
 });
 
