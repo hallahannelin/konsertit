@@ -1,0 +1,28 @@
+name: Lähetä muistutus (send push reminder)
+
+on:
+  schedule:
+    - cron: "7 8 * * 0"   # Sundays ~10:07 Finnish time (sends every 2nd week, see config.py)
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Send now, even if it's not a reminder week"
+        type: boolean
+        default: true
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install pywebpush
+      - name: Send
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_SUBSCRIPTIONS: ${{ secrets.PUSH_SUBSCRIPTIONS }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force && '1' || '0' }}
+        run: python notify.py
