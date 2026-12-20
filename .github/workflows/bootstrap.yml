@@ -1,0 +1,24 @@
+name: Asenna sovellus (one-time setup)
+
+on:
+  push:
+    paths: ["bootstrap.b64"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack app files
+        run: |
+          base64 -d bootstrap.b64 | tar -xz
+          git rm -q bootstrap.b64
+          git config user.name "konsertti-botti"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "Lisää konserttisovellus"
+          git push
