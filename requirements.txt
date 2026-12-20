@@ -1,0 +1,4 @@
+requests>=2.31
+anthropic>=0.40
+playwright>=1.45
+pywebpush>=2.0
