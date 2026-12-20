@@ -1,8 +1,8 @@
 {
  "Menoinfo": {
-  "failures": 1,
-  "last_count": 0,
-  "last_error": "RuntimeError: AI ei palauttanut listaa / no JSON list in AI reply",
+  "failures": 0,
+  "last_count": 33,
+  "last_error": null,
   "last_ok": "2026-12-20"
  },
  "Lippu.fi": {
@@ -12,7 +12,7 @@
  },
  "Visit Häme": {
   "failures": 0,
-  "last_count": 12,
+  "last_count": 11,
   "last_error": null,
   "last_ok": "2026-12-20"
  },
