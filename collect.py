@@ -120,6 +120,15 @@ def read_page(browser, url):
         for _ in range(4):  # scroll so lazy-loaded listings appear
             page.mouse.wheel(0, 4000)
             page.wait_for_timeout(1200)
+        for _ in range(15):  # press "Näytä enemmän" (show more) to load more events
+            more = page.get_by_text(re.compile(r"^\s*(näytä enemmän|lataa lisää)\s*$", re.I))
+            if more.count() == 0:
+                break
+            try:
+                more.first.click(timeout=5000)
+                page.wait_for_timeout(1500)
+            except Exception:
+                break
         text = page.inner_text("body")
         links = page.eval_on_selector_all(
             "a[href]", "els => els.map(a => (a.innerText.trim().slice(0,80)) + ' -> ' + a.href)")
