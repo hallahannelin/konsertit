@@ -248,12 +248,18 @@ def main():
 
     fresh, ok_sources = [], set()
 
+    # Ticketmaster is optional: it only gives keys to businesses. Its concerts
+    # also appear in Menoinfo, so without a key this source is simply skipped.
     try:
+        if not os.environ.get("TICKETMASTER_API_KEY"):
+            raise LookupError("skipped")
         tm = fetch_ticketmaster()
         fresh += tm
         ok_sources.add("Ticketmaster")
         update_status(status, "Ticketmaster", len(tm), None, may_be_empty=True)
         print(f"Ticketmaster: {len(tm)}")
+    except LookupError:
+        print("Ticketmaster: skipped (no key)")
     except Exception as e:
         update_status(status, "Ticketmaster", 0, f"{type(e).__name__}: {e}"[:300])
         print(f"Ticketmaster FAILED: {e}")
