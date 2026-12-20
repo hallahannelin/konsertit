@@ -34,8 +34,17 @@ else:
     body = f"{len(upcoming)} tulevaa konserttia. Katso lista!"
 payload = json.dumps({"title": f"Konsertit {config.TOWN}ssa 🎵", "body": body})
 
-subs = json.loads(os.environ["PUSH_SUBSCRIPTIONS"])
-subs = subs if isinstance(subs, list) else [subs]
+# PUSH_SUBSCRIPTIONS: one or more phone codes, pasted one after another in any
+# form (with or without [ ], commas, line breaks or extra text around them).
+raw = os.environ["PUSH_SUBSCRIPTIONS"]
+subs, seen, pos = [], set(), 0
+while (pos := raw.find('{"endpoint"', pos)) != -1:
+    obj, end = json.JSONDecoder().raw_decode(raw, pos)
+    if obj["endpoint"] not in seen:
+        seen.add(obj["endpoint"])
+        subs.append(obj)
+    pos = end
+print(f"{len(subs)} phone(s)")
 
 with tempfile.NamedTemporaryFile("w", suffix=".pem", delete=False) as f:
     f.write(os.environ["VAPID_PRIVATE_KEY"].replace("\\n", "\n").strip() + "\n")
