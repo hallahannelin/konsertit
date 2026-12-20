@@ -1,0 +1,25 @@
+{
+ "Menoinfo": {
+  "failures": 0,
+  "last_count": 2,
+  "last_error": null,
+  "last_ok": "2026-12-20"
+ },
+ "Lippu.fi": {
+  "failures": 1,
+  "last_count": 0,
+  "last_error": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.lippu.fi/search/?searchterm=H%C3%A4meenlinna\nCall log:\n  - navigating to \"https://www.lippu.fi/search/?searchterm=H%C3%A4meenlinna\", waiting until \"domcontentloaded\"\n"
+ },
+ "Visit Häme": {
+  "failures": 0,
+  "last_count": 1,
+  "last_error": null,
+  "last_ok": "2026-12-20"
+ },
+ "Jazz Finland": {
+  "failures": 0,
+  "last_count": 0,
+  "last_error": null,
+  "last_ok": "2026-12-20"
+ }
+}

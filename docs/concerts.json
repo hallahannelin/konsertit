@@ -1,1 +1,33 @@
-{"updated": "2026-11-18T10:00", "new_days": 14, "concerts": []}
+{
+ "updated": "2026-12-20T19:50",
+ "new_days": 14,
+ "concerts": [
+  {
+   "title": "Johnny Burgin (US)",
+   "date": "2026-12-20",
+   "time": "",
+   "venue": "Suisto-klubi, Verkatehtaankuja 7, 13200 Hämeenlinna",
+   "url": "https://hame.menoinfo.fi/fi-FI/page/6aa8b56fa2959eeb6bdd3a2c/Johnny%20Burgin%20(US)",
+   "source": "Menoinfo",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Lumiukko -musiikkisatu",
+   "date": "2026-12-20",
+   "time": "",
+   "venue": "Spektri, Hämeenlinna",
+   "url": "https://visithame.fi/event/6b17c8461869940007c81a85_1/",
+   "source": "Visit Häme",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Johnny Burgin (US)",
+   "date": "2026-12-21",
+   "time": "",
+   "venue": "Suisto-klubi, Verkatehtaankuja 7, 13200 Hämeenlinna",
+   "url": "https://hame.menoinfo.fi/fi-FI/page/6aa8b56fa2959eeb6bdd3a2c/Johnny%20Burgin%20(US)",
+   "source": "Menoinfo",
+   "first_seen": "2026-12-20"
+  }
+ ]
+}
