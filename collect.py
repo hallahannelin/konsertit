@@ -158,15 +158,22 @@ SIVU:
 def ai_extract(client, content, page_url):
     msg = client.messages.create(
         model=config.AI_MODEL,
-        max_tokens=8000,
+        max_tokens=32000,
         messages=[{"role": "user", "content": PROMPT.format(
             town=config.TOWN, today=TODAY.isoformat(), page_url=page_url, content=content)}],
     )
     text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
-    m = re.search(r"\[.*\]", text, re.S)
-    if not m:
+    # Read each {...} concert separately, so a reply that was cut off still
+    # gives us every concert that came through complete.
+    items = []
+    for chunk in re.findall(r"\{[^{}]*\}", text):
+        try:
+            items.append(json.loads(chunk))
+        except ValueError:
+            pass
+    if not items and "[]" not in text:
         raise RuntimeError("AI ei palauttanut listaa / no JSON list in AI reply")
-    return json.loads(m.group(0))
+    return items
 
 
 def fetch_ai_sources():
