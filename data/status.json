@@ -3,7 +3,7 @@
   "failures": 0,
   "last_count": 28,
   "last_error": null,
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "Lippu.fi": {
   "failures": 1,
@@ -12,14 +12,14 @@
  },
  "Visit Häme": {
   "failures": 0,
-  "last_count": 10,
+  "last_count": 9,
   "last_error": null,
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  },
  "Jazz Finland": {
   "failures": 0,
   "last_count": 0,
   "last_error": null,
-  "last_ok": "2026-12-24"
+  "last_ok": "2026-12-25"
  }
 }

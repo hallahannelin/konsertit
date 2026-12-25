@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T04:03",
+ "updated": "2026-12-25T04:05",
  "new_days": 14,
  "concerts": [
   {
    "title": "Live @ Albertin Kellari - Kepittäjät",
    "date": "2026-12-26",
    "time": "19:00",
-   "venue": "Albertin Kellari, 13100 Hämeenlinna",
+   "venue": "Albertin Kellari, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b129ec7230f4c0007219300/Live%20%40%20Albertin%20Kellari%20-%20Kepitt%C3%A4j%C3%A4t",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -15,7 +15,7 @@
    "title": "Tapsanpäivän Pete Peltola",
    "date": "2026-12-26",
    "time": "19:00",
-   "venue": "Kyläkasino, Sibeliuksenkatu 2, 13100 Hämeenlinna",
+   "venue": "Kyläkasino, Sibeliuksenkatu 2, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6ada42967850f1000764d55a/Tapsanp%C3%A4iv%C3%A4n%20Pete%20Peltola",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -24,7 +24,7 @@
    "title": "SEMIPERFECKT STRANGERS!",
    "date": "2026-12-31",
    "time": "19:30",
-   "venue": "Nummen Niilo Warehouse, Sammontie 4, 13500 Hämeenlinna",
+   "venue": "Nummen Niilo Warehouse, Sammontie 4, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b1485c349296f00074a9198/SEMIPERFECKT%20STRANGERS!",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -33,7 +33,7 @@
    "title": "Live @ Albertin Kellari - Ants In The Pants",
    "date": "2026-12-31",
    "time": "20:00",
-   "venue": "Albertin Kellari, 13100 Hämeenlinna",
+   "venue": "Albertin Kellari, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6afed6288e81bc0007ed2f79/Live%20%40%20Albertin%20Kellari%20-%20Ants%20In%20The%20Pants",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -51,16 +51,16 @@
    "title": "Kristalleista Kristukseen -ylistysilta",
    "date": "2027-01-04",
    "time": "16:00",
-   "venue": "Hämeenlinna",
-   "url": "https://visithame.fi/event/6b224f0e1869940007c96d79/",
-   "source": "Visit Häme",
+   "venue": "Turuntie 34, Hämeenlinna",
+   "url": "https://hame.menoinfo.fi/fi-FI/page/6b224f0e1869940007c96d79/Kristalleista%20Kristukseen%20-ylistysilta",
+   "source": "Menoinfo",
    "first_seen": "2026-12-22"
   },
   {
    "title": "Tunnelmallinen Loppiaiskonsertti",
    "date": "2027-01-06",
    "time": "11:00",
-   "venue": "Kirkkokuja 27, 14840 Tuulos",
+   "venue": "Kirkkokuja 27, Tuulos",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b22af01ed64af00079f6178/Tunnelmallinen%20Loppiaiskonsertti",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -69,7 +69,7 @@
    "title": "Aron - Elvis gospel",
    "date": "2027-01-06",
    "time": "16:00",
-   "venue": "Hautausmaantie 20, 13110 Hämeenlinna",
+   "venue": "Hautausmaantie 20, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b16fd55704f80000776833b/Aron%20-%20Elvis%20gospel",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -78,7 +78,7 @@
    "title": "Live @ Albertin Kellari - Pekka Tiilikainen & Beatmakers",
    "date": "2027-01-08",
    "time": "19:30",
-   "venue": "Albertin Kellari, 13100 Hämeenlinna",
+   "venue": "Albertin Kellari, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b23ee3a1869940007c9ae24/Live%20%40%20Albertin%20Kellari%20-%20Pekka%20Tiilikainen%20%26%20Beatmakers",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -87,7 +87,7 @@
    "title": "Old Cover Tornados",
    "date": "2027-01-09",
    "time": "19:30",
-   "venue": "Kyläkasino, Sibeliuksenkatu 2, 13100 Hämeenlinna",
+   "venue": "Kyläkasino, Sibeliuksenkatu 2, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b1c8c97c0872e0007d0298e/Old%20Cover%20Tornados",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -96,7 +96,7 @@
    "title": "Live @ Albertin Kellari - Kari Komulainen & Kaiku-orkesteri",
    "date": "2027-01-15",
    "time": "19:30",
-   "venue": "Albertin Kellari, 13100 Hämeenlinna",
+   "venue": "Albertin Kellari, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b23f01049296f00074cf1b4/Live%20%40%20Albertin%20Kellari%20-%20Kari%20Komulainen%20%26%20Kaiku-orkesteri",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -105,7 +105,7 @@
    "title": "Jimmy Cola",
    "date": "2027-01-15",
    "time": "20:00",
-   "venue": "Kyläkasino, Sibeliuksenkatu 2, 13100 Hämeenlinna",
+   "venue": "Kyläkasino, Sibeliuksenkatu 2, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b1c8d4ec0872e0007d02996/Jimmy%20Cola",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -114,7 +114,7 @@
    "title": "Whispered + Torchia",
    "date": "2027-01-15",
    "time": "",
-   "venue": "Suisto-klubi, Verkatehtaankuja 7, 13200 Hämeenlinna",
+   "venue": "Suisto-klubi, Verkatehtaankuja 7, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6ac9aad7a2959eeb6bdd7278/Whispered%20%2B%20Torchia",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -123,7 +123,7 @@
    "title": "Juliet Jonesin Sydän",
    "date": "2027-01-16",
    "time": "",
-   "venue": "Suisto-klubi, Verkatehtaankuja 7, 13200 Hämeenlinna",
+   "venue": "Suisto-klubi, Verkatehtaankuja 7, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6af7cf2ba2959eeb6bddbd9d/Juliet%20Jonesin%20Syd%C3%A4n",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -132,7 +132,7 @@
    "title": "Whispered + Torchia",
    "date": "2027-01-16",
    "time": "",
-   "venue": "Suisto-klubi, Verkatehtaankuja 7, 13200 Hämeenlinna",
+   "venue": "Suisto-klubi, Verkatehtaankuja 7, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6ac9aad7a2959eeb6bdd7278/Whispered%20%2B%20Torchia",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -141,7 +141,7 @@
    "title": "Juliet Jonesin Sydän",
    "date": "2027-01-17",
    "time": "",
-   "venue": "Suisto-klubi, Verkatehtaankuja 7, 13200 Hämeenlinna",
+   "venue": "Suisto-klubi, Verkatehtaankuja 7, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6af7cf2ba2959eeb6bddbd9d/Juliet%20Jonesin%20Syd%C3%A4n",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -150,7 +150,7 @@
    "title": "Eräs Chydenius",
    "date": "2027-01-22",
    "time": "16:30",
-   "venue": "Eräs Teatteri, Aulangontie 1b, 13210 Hämeenlinna",
+   "venue": "Eräs Teatteri, Aulangontie 1b, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b20154ed10cb900070fbb5c/Er%C3%A4s%20Chydenius",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -159,7 +159,7 @@
    "title": "Live @ Albertin Kellari - Laiska Lepponen & Kari Tiilikainen x DJ Jaymayan",
    "date": "2027-01-22",
    "time": "19:30",
-   "venue": "Albertin Kellari, 13100 Hämeenlinna",
+   "venue": "Albertin Kellari, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b23f1aac0872e0007d10ec5/Live%20%40%20Albertin%20Kellari%20-%20Laiska%20Lepponen%20%26%20Kari%20Tiilikainen%20x%20DJ%20Jaymayan",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -168,7 +168,7 @@
    "title": "Pekka Laine & The Enchanted",
    "date": "2027-01-22",
    "time": "",
-   "venue": "Suisto-klubi, Verkatehtaankuja 7, 13200 Hämeenlinna",
+   "venue": "Suisto-klubi, Verkatehtaankuja 7, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6acafc49a2959eeb6bdd73aa/Pekka%20Laine%20%26%20The%20Enchanted",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -177,7 +177,7 @@
    "title": "Pekka Laine & The Enchanted",
    "date": "2027-01-23",
    "time": "",
-   "venue": "Suisto-klubi, Verkatehtaankuja 7, 13200 Hämeenlinna",
+   "venue": "Suisto-klubi, Verkatehtaankuja 7, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6acafc49a2959eeb6bdd73aa/Pekka%20Laine%20%26%20The%20Enchanted",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -186,7 +186,7 @@
    "title": "VANAI (Levynjulkaisukeikka) + Kosto",
    "date": "2027-01-23",
    "time": "",
-   "venue": "Suisto-klubi, Verkatehtaankuja 7, 13200 Hämeenlinna",
+   "venue": "Suisto-klubi, Verkatehtaankuja 7, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6ac8596ca2959eeb6bdd702b/VANAI%20(Levynjulkaisukeikka)%20%2B%20Kosto",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -195,7 +195,7 @@
    "title": "VANAI (Levynjulkaisukeikka) + Kosto",
    "date": "2027-01-24",
    "time": "",
-   "venue": "Suisto-klubi, Verkatehtaankuja 7, 13200 Hämeenlinna",
+   "venue": "Suisto-klubi, Verkatehtaankuja 7, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6ac8596ca2959eeb6bdd702b/VANAI%20(Levynjulkaisukeikka)%20%2B%20Kosto",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -204,17 +204,8 @@
    "title": "Keiski & ENO - Entisten Nuorten konsertti",
    "date": "2027-01-26",
    "time": "17:00",
-   "venue": "Verkatehdas, Vanajasali, Paasikiventie 2, 13200 Hämeenlinna",
+   "venue": "Verkatehdas, Vanajasali, Paasikiventie 2, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6a2a62ecfafad1b3a6fb527f/Keiski%20%26%20ENO%20-%20Entisten%20Nuorten%20konsertti",
-   "source": "Menoinfo",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "title": "Freud Marx Engels & Jung Revisited",
-   "date": "2027-01-29",
-   "time": "",
-   "venue": "Suisto-klubi, Verkatehtaankuja 7, 13200 Hämeenlinna",
-   "url": "https://hame.menoinfo.fi/fi-FI/page/6add7143a2959eeb6bdd8e2a/Freud%20Marx%20Engels%20%26%20Jung%20Revisited",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
   },
@@ -222,7 +213,7 @@
    "title": "Varusmiessoittokunnan reserviläiset: Erittäin Salainen",
    "date": "2027-01-30",
    "time": "16:00",
-   "venue": "Verkatehdas, Vanajasali, Paasikiventie 2, 13200 Hämeenlinna",
+   "venue": "Verkatehdas, Vanajasali, Paasikiventie 2, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6ac0acc1a2959eeb6bdd6278/Varusmiessoittokunnan%20reservil%C3%A4iset%3A%20Eritt%C3%A4in%20Salainen",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -231,17 +222,8 @@
    "title": "Anssi Känsälä Duo",
    "date": "2027-01-30",
    "time": "19:30",
-   "venue": "Kyläkasino, Sibeliuksenkatu 2, 13100 Hämeenlinna",
+   "venue": "Kyläkasino, Sibeliuksenkatu 2, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b1c8df2c0872e0007d0299f/Anssi%20K%C3%A4ns%C3%A4l%C3%A4%20Duo",
-   "source": "Menoinfo",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "title": "Freud Marx Engels & Jung Revisited",
-   "date": "2027-01-30",
-   "time": "",
-   "venue": "Suisto-klubi, Verkatehtaankuja 7, 13200 Hämeenlinna",
-   "url": "https://hame.menoinfo.fi/fi-FI/page/6add7143a2959eeb6bdd8e2a/Freud%20Marx%20Engels%20%26%20Jung%20Revisited",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
   },
@@ -249,7 +231,7 @@
    "title": "Rotten Sound, Dome Runner, Lohdunsyöjä",
    "date": "2027-01-30",
    "time": "",
-   "venue": "Suisto-klubi, Verkatehtaankuja 7, 13200 Hämeenlinna",
+   "venue": "Suisto-klubi, Verkatehtaankuja 7, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b21ff27a2959eeb6bde007b/Rotten%20Sound%2C%20Dome%20Runner%2C%20Lohdunsy%C3%B6j%C3%A4",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -258,7 +240,7 @@
    "title": "Konsertti Sibeliuksen syntymäkodissa - Franz Schubert 230 vuotta",
    "date": "2027-01-31",
    "time": "12:00",
-   "venue": "Sibeliuksen syntymäkoti, Hallituskatu 11, 13100 Hämeenlinna",
+   "venue": "Sibeliuksen syntymäkoti, Hallituskatu 11, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b190d3649296f00074b839b/Konsertti%20Sibeliuksen%20syntym%C3%A4kodissa%20-%20Franz%20Schubert%20230%20vuotta",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -267,10 +249,19 @@
    "title": "Rotten Sound, Dome Runner, Lohdunsyöjä",
    "date": "2027-01-31",
    "time": "",
-   "venue": "Suisto-klubi, Verkatehtaankuja 7, 13200 Hämeenlinna",
+   "venue": "Suisto-klubi, Verkatehtaankuja 7, Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b21ff27a2959eeb6bde007b/Rotten%20Sound%2C%20Dome%20Runner%2C%20Lohdunsy%C3%B6j%C3%A4",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
+  },
+  {
+   "title": "THE GRAND STARS ORCHESTRA \"The Greatest Film Music Show\"",
+   "date": "2027-02-02",
+   "time": "17:00",
+   "venue": "Verkatehdas, Vanajasali, Paasikiventie 2, Hämeenlinna",
+   "url": "https://hame.menoinfo.fi/fi-FI/page/6a266d9bfafad1b3a675acc1/THE%20GRAND%20STARS%20ORCHESTRA%20%22The%20Greatest%20Film%20Music%20Show",
+   "source": "Menoinfo",
+   "first_seen": "2026-12-25"
   }
  ]
 }
