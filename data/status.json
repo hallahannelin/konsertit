@@ -1,9 +1,9 @@
 {
  "Menoinfo": {
   "failures": 0,
-  "last_count": 28,
+  "last_count": 30,
   "last_error": null,
-  "last_ok": "2026-12-25"
+  "last_ok": "2026-12-26"
  },
  "Lippu.fi": {
   "failures": 1,
@@ -14,12 +14,12 @@
   "failures": 0,
   "last_count": 9,
   "last_error": null,
-  "last_ok": "2026-12-25"
+  "last_ok": "2026-12-26"
  },
  "Jazz Finland": {
   "failures": 0,
   "last_count": 0,
   "last_error": null,
-  "last_ok": "2026-12-25"
+  "last_ok": "2026-12-26"
  }
 }

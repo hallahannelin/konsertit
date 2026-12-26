@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:05",
+ "updated": "2026-12-26T03:59",
  "new_days": 14,
  "concerts": [
   {
@@ -48,19 +48,10 @@
    "first_seen": "2026-12-20"
   },
   {
-   "title": "Kristalleista Kristukseen -ylistysilta",
-   "date": "2027-01-04",
-   "time": "16:00",
-   "venue": "Turuntie 34, Hämeenlinna",
-   "url": "https://hame.menoinfo.fi/fi-FI/page/6b224f0e1869940007c96d79/Kristalleista%20Kristukseen%20-ylistysilta",
-   "source": "Menoinfo",
-   "first_seen": "2026-12-22"
-  },
-  {
    "title": "Tunnelmallinen Loppiaiskonsertti",
    "date": "2027-01-06",
    "time": "11:00",
-   "venue": "Kirkkokuja 27, Tuulos",
+   "venue": "Kirkkokuja 27, 14840 Tuulos",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b22af01ed64af00079f6178/Tunnelmallinen%20Loppiaiskonsertti",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -69,7 +60,7 @@
    "title": "Aron - Elvis gospel",
    "date": "2027-01-06",
    "time": "16:00",
-   "venue": "Hautausmaantie 20, Hämeenlinna",
+   "venue": "Hautausmaantie 20, 13110 Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b16fd55704f80000776833b/Aron%20-%20Elvis%20gospel",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -147,7 +138,7 @@
    "first_seen": "2026-12-20"
   },
   {
-   "title": "Eräs Chydenius",
+   "title": "Eräs Chydenius - Kaj Chydeniuksen lauluja",
    "date": "2027-01-22",
    "time": "16:30",
    "venue": "Eräs Teatteri, Aulangontie 1b, Hämeenlinna",
@@ -210,6 +201,15 @@
    "first_seen": "2026-12-20"
   },
   {
+   "title": "Freud Marx Engels & Jung Revisited",
+   "date": "2027-01-29",
+   "time": "",
+   "venue": "Suisto-klubi, Verkatehtaankuja 7, Hämeenlinna",
+   "url": "https://hame.menoinfo.fi/fi-FI/page/6add7143a2959eeb6bdd8e2a/Freud%20Marx%20Engels%20%26%20Jung%20Revisited",
+   "source": "Menoinfo",
+   "first_seen": "2026-12-26"
+  },
+  {
    "title": "Varusmiessoittokunnan reserviläiset: Erittäin Salainen",
    "date": "2027-01-30",
    "time": "16:00",
@@ -226,6 +226,15 @@
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b1c8df2c0872e0007d0299f/Anssi%20K%C3%A4ns%C3%A4l%C3%A4%20Duo",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Freud Marx Engels & Jung Revisited",
+   "date": "2027-01-30",
+   "time": "",
+   "venue": "Suisto-klubi, Verkatehtaankuja 7, Hämeenlinna",
+   "url": "https://hame.menoinfo.fi/fi-FI/page/6add7143a2959eeb6bdd8e2a/Freud%20Marx%20Engels%20%26%20Jung%20Revisited",
+   "source": "Menoinfo",
+   "first_seen": "2026-12-26"
   },
   {
    "title": "Rotten Sound, Dome Runner, Lohdunsyöjä",
@@ -255,7 +264,7 @@
    "first_seen": "2026-12-20"
   },
   {
-   "title": "THE GRAND STARS ORCHESTRA \"The Greatest Film Music Show\"",
+   "title": "THE GRAND STARS ORCHESTRA - The Greatest Film Music Show",
    "date": "2027-02-02",
    "time": "17:00",
    "venue": "Verkatehdas, Vanajasali, Paasikiventie 2, Hämeenlinna",
