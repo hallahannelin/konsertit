@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T04:07",
+ "updated": "2026-12-31T04:05",
  "new_days": 14,
  "concerts": [
   {
    "title": "SEMIPERFECKT STRANGERS!",
    "date": "2026-12-31",
    "time": "19:30",
-   "venue": "Nummen Niilo Warehouse, Sammontie 4, Hämeenlinna",
+   "venue": "Nummen Niilo Warehouse",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b1485c349296f00074a9198/SEMIPERFECKT%20STRANGERS!",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -15,7 +15,7 @@
    "title": "Live @ Albertin Kellari - Ants In The Pants",
    "date": "2026-12-31",
    "time": "20:00",
-   "venue": "Albertin Kellari, Hämeenlinna",
+   "venue": "Albertin Kellari",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6afed6288e81bc0007ed2f79/Live%20%40%20Albertin%20Kellari%20-%20Ants%20In%20The%20Pants",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -33,7 +33,7 @@
    "title": "Kristalleista Kristukseen -ylistysilta",
    "date": "2027-01-04",
    "time": "16:00",
-   "venue": "Turuntie 34, Hämeenlinna",
+   "venue": "Turuntie 34, 13130 Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b224f0e1869940007c96d79/Kristalleista%20Kristukseen%20-ylistysilta",
    "source": "Menoinfo",
    "first_seen": "2026-12-28"
@@ -51,16 +51,25 @@
    "title": "Aron - Elvis gospel",
    "date": "2027-01-06",
    "time": "16:00",
-   "venue": "Hautausmaantie 20, Hämeenlinna",
+   "venue": "Hautausmaantie 20, 13110 Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b16fd55704f80000776833b/Aron%20-%20Elvis%20gospel",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
   },
   {
+   "title": "Loppiaistanssit Kouvalan maamiesseurantalolla Hattulassa",
+   "date": "2027-01-06",
+   "time": "",
+   "venue": "Kouvalan maamiesseurantalo, Hattula",
+   "url": "https://visithame.fi/event/6b034baa8e81bc0007edf1a4/",
+   "source": "Visit Häme",
+   "first_seen": "2026-12-31"
+  },
+  {
    "title": "Live @ Albertin Kellari - Pekka Tiilikainen & Beatmakers",
    "date": "2027-01-08",
    "time": "19:30",
-   "venue": "Albertin Kellari, Hämeenlinna",
+   "venue": "Albertin Kellari",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b23ee3a1869940007c9ae24/Live%20%40%20Albertin%20Kellari%20-%20Pekka%20Tiilikainen%20%26%20Beatmakers",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -78,7 +87,7 @@
    "title": "Lastenmusiikkikonsertti",
    "date": "2027-01-11",
    "time": "15:00",
-   "venue": "Turuntie 34, Hämeenlinna",
+   "venue": "Turuntie 34, 13130 Hämeenlinna",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b321348bc06d3000711078e/Lastenmusiikkikonsertti",
    "source": "Menoinfo",
    "first_seen": "2026-12-29"
@@ -87,7 +96,7 @@
    "title": "Live @ Albertin Kellari - Kari Komulainen & Kaiku-orkesteri",
    "date": "2027-01-15",
    "time": "19:30",
-   "venue": "Albertin Kellari, Hämeenlinna",
+   "venue": "Albertin Kellari",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b23f01049296f00074cf1b4/Live%20%40%20Albertin%20Kellari%20-%20Kari%20Komulainen%20%26%20Kaiku-orkesteri",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
@@ -150,7 +159,7 @@
    "title": "Live @ Albertin Kellari - Laiska Lepponen & Kari Tiilikainen x DJ Jaymayan",
    "date": "2027-01-22",
    "time": "19:30",
-   "venue": "Albertin Kellari, Hämeenlinna",
+   "venue": "Albertin Kellari",
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b23f1aac0872e0007d10ec5/Live%20%40%20Albertin%20Kellari%20-%20Laiska%20Lepponen%20%26%20Kari%20Tiilikainen%20x%20DJ%20Jaymayan",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
