@@ -1,14 +1,14 @@
 {
- "updated": "2027-01-01T04:08",
+ "updated": "2027-01-02T04:00",
  "new_days": 14,
  "concerts": [
   {
    "title": "Kristalleista Kristukseen -ylistysilta",
    "date": "2027-01-04",
    "time": "16:00",
-   "venue": "Hämeenlinna",
-   "url": "https://visithame.fi/event/6b224f0e1869940007c96d79/",
-   "source": "Visit Häme",
+   "venue": "Turuntie 34, 13130 Hämeenlinna",
+   "url": "https://hame.menoinfo.fi/fi-FI/page/6b224f0e1869940007c96d79/Kristalleista%20Kristukseen%20-ylistysilta",
+   "source": "Menoinfo",
    "first_seen": "2026-12-28"
   },
   {
@@ -28,6 +28,15 @@
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b16fd55704f80000776833b/Aron%20-%20Elvis%20gospel",
    "source": "Menoinfo",
    "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Loppiaistanssit Kouvalan maamiesseurantalolla Hattulassa",
+   "date": "2027-01-06",
+   "time": "",
+   "venue": "Kouvalan maamiesseurantalo, Hattula",
+   "url": "https://visithame.fi/event/6b034baa8e81bc0007edf1a4/",
+   "source": "Visit Häme",
+   "first_seen": "2027-01-02"
   },
   {
    "title": "Live @ Albertin Kellari - Pekka Tiilikainen & Beatmakers",
@@ -253,6 +262,15 @@
    "url": "https://hame.menoinfo.fi/fi-FI/page/6b2b39c5a2959eeb6bde0ebb/Kovaa%20Rasvaa%2C%20Bad%20Jesus%20Experience%2C%20Frigid%20Winter%2C%20Aamut%C3%A4hti",
    "source": "Menoinfo",
    "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Yläkerta-klubi: Juhani Tikkanen",
+   "date": "2027-02-06",
+   "time": "17:00",
+   "venue": "Yläkerta-klubi, Sibeliuksenkatu 2, 13100 Hämeenlinna",
+   "url": "https://hame.menoinfo.fi/fi-FI/page/6af4cba71732c1000749fdac/Yl%C3%A4kerta-klubi%3A%20Juhani%20Tikkanen",
+   "source": "Menoinfo",
+   "first_seen": "2027-01-02"
   },
   {
    "title": "Kovaa Rasvaa, Bad Jesus Experience, Frigid Winter, Aamutähti",

@@ -1,9 +1,9 @@
 {
  "Menoinfo": {
   "failures": 0,
-  "last_count": 31,
+  "last_count": 33,
   "last_error": null,
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "Lippu.fi": {
   "failures": 1,
@@ -12,14 +12,14 @@
  },
  "Visit Häme": {
   "failures": 0,
-  "last_count": 12,
+  "last_count": 7,
   "last_error": null,
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "Jazz Finland": {
   "failures": 0,
   "last_count": 0,
   "last_error": null,
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  }
 }
